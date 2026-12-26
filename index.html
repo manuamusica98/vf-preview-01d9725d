@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de-CH"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VEKTORFIX – Dein KI-Logo als echter Vektor in 24 Stunden</title>
+<style>
+@font-face{font-family:M;src:url(fonts/Montserrat.ttf);font-weight:100 900}
+:root{--y:#ffe600;--r:#ff2d2d;--b:#0a0a0a;--g:#161616;--w:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:M,Arial Black,Arial,sans-serif;background:var(--b);color:var(--w);line-height:1.35;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.top{background:var(--y);color:#000;font-weight:900;text-transform:uppercase;letter-spacing:.06em;overflow:hidden;white-space:nowrap;font-size:14px;padding:9px 0}
+.top span{display:inline-block;animation:m 26s linear infinite;padding-left:100%}
+@keyframes m{to{transform:translateX(-100%)}}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-weight:900;font-size:26px;letter-spacing:-.02em}.logo b{color:var(--y)}
+.btn{display:inline-block;background:var(--y);color:#000;font-weight:900;text-transform:uppercase;padding:18px 34px;font-size:18px;text-decoration:none;border:3px solid var(--y);transition:.15s;box-shadow:6px 6px 0 var(--r)}
+.btn:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--r)}
+.btn.s{padding:11px 20px;font-size:14px;box-shadow:none}
+.hero{padding:56px 0 70px;position:relative}
+.hero h1{font-size:clamp(46px,9vw,118px);line-height:.92;font-weight:900;text-transform:uppercase;letter-spacing:-.035em}
+.hero h1 em{font-style:normal;color:var(--b);background:var(--y);padding:0 .12em;display:inline-block;transform:rotate(-2deg)}
+.hero h1 u{text-decoration:none;color:var(--r)}
+.hero p{font-size:clamp(19px,2.2vw,28px);max-width:760px;margin:28px 0 38px;font-weight:600}
+.badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.badges span{border:2px solid #333;padding:9px 16px;font-weight:800;font-size:14px;text-transform:uppercase}
+.badges span:before{content:"✔ ";color:var(--y)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:50px;border:3px solid var(--y)}
+.vs div{padding:30px;text-align:center}.vs .a{background:#1c1c1c}.vs .c{background:var(--y);color:#000}
+.vs h3{font-size:28px;font-weight:900;text-transform:uppercase}.vs p{margin:10px 0 0;font-weight:700}
+.pix{width:150px;height:150px;margin:0 auto 14px;background:conic-gradient(#ff2d2d 0 25%,#ffe600 0 50%,#fff 0 75%,#555 0);filter:blur(5px);border-radius:50%}
+.vec{width:150px;height:150px;margin:0 auto 14px;background:conic-gradient(#ff2d2d 0 25%,#000 0 50%,#fff 0 75%,#0a0a0a 0);border-radius:50%;border:4px solid #000}
+section{padding:80px 0;border-top:3px solid #222}
+h2{font-size:clamp(34px,5.5vw,70px);font-weight:900;text-transform:uppercase;line-height:.98;letter-spacing:-.03em;margin-bottom:30px}
+h2 em{font-style:normal;color:var(--y)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:var(--g);padding:30px;border-left:8px solid var(--y)}
+.step .n{font-size:70px;font-weight:900;color:var(--y);line-height:1}.step h3{font-size:24px;text-transform:uppercase;font-weight:900;margin:8px 0}
+.step p{color:#ccc;font-weight:500}
+.get{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.get div{background:var(--g);padding:22px;text-align:center;font-weight:800;text-transform:uppercase;border-top:5px solid var(--r)}
+.get small{display:block;color:#aaa;font-weight:500;text-transform:none;margin-top:6px}
+.price{background:var(--y);color:#000;padding:56px 28px;text-align:center;border:6px solid #000;box-shadow:12px 12px 0 var(--r);max-width:720px;margin:0 auto}
+.price .big{font-size:clamp(80px,16vw,170px);font-weight:900;line-height:.9;letter-spacing:-.05em}
+.price .big sup{font-size:.28em;vertical-align:top;letter-spacing:0}
+.price h3{font-size:26px;text-transform:uppercase;font-weight:900;margin-bottom:6px}
+.price ul{list-style:none;margin:26px 0;font-weight:800;font-size:19px;text-align:left;display:inline-block}
+.price li:before{content:"✔  ";font-weight:900}
+.price .btn{background:#000;color:var(--y);border-color:#000;box-shadow:6px 6px 0 var(--r)}
+.fine{margin-top:18px;font-size:14px;font-weight:700}
+.nohid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.nohid div{border:3px solid #333;padding:20px;font-weight:800;text-transform:uppercase;text-align:center}
+.nohid b{display:block;color:var(--y);font-size:34px}
+details{background:var(--g);margin-bottom:12px;padding:20px 24px;border-left:8px solid var(--r)}
+summary{cursor:pointer;font-weight:900;font-size:19px;text-transform:uppercase}
+details p{margin-top:12px;color:#ddd;font-weight:500}
+.cta{background:var(--r);text-align:center;padding:90px 0;border-top:0}
+.cta h2{color:#fff}.cta .btn{background:#000;color:var(--y);border-color:#000;box-shadow:6px 6px 0 var(--y)}
+footer{padding:36px 0;color:#777;font-size:13px;font-weight:600}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
+@media(max-width:900px){.steps,.get,.nohid{grid-template-columns:1fr 1fr}.vs{grid-template-columns:1fr}}
+@media(max-width:600px){.steps,.get,.nohid{grid-template-columns:1fr}.btn{width:100%;text-align:center}.btn.s{width:auto}.hero h1 em{transform:none}}
+
+.zl{font-size:20px;font-weight:600;max-width:820px;margin-bottom:26px}
+.zoomwrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.zp{background:var(--g);border:3px solid #333;padding:14px}.zp.good{border-color:var(--y)}
+.zt{font-weight:900;text-transform:uppercase;font-size:14px;letter-spacing:.08em;margin-bottom:10px;color:#bbb}.good .zt{color:var(--y)}
+.zv{aspect-ratio:1/1;background:#000;overflow:hidden;cursor:zoom-in;position:relative}
+.zv img{width:100%;height:100%;display:block;transform-origin:50% 50%;will-change:transform}
+.sticker{position:absolute;z-index:5;right:6px;top:-96px;transform:rotate(-7deg);background:var(--r);color:#fff;font-weight:900;font-size:22px;text-align:center;padding:12px 18px;border:4px solid #fff;box-shadow:5px 5px 0 #000;line-height:1.05;text-transform:uppercase}
+.zc{display:flex;gap:16px;align-items:center;margin-top:22px;font-weight:800;text-transform:uppercase}
+.zc input{flex:1;accent-color:#ffe600;height:34px}
+.fine2{margin-top:12px;color:#888;font-size:13px;font-weight:600}
+@media(max-width:700px){.zoomwrap{grid-template-columns:1fr}.sticker{top:-84px;right:4px;font-size:18px}}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.tier{background:var(--y);color:#000;padding:34px 24px;border:5px solid #000;box-shadow:8px 8px 0 var(--r);display:flex;flex-direction:column}
+.tier.dark{background:var(--g);color:#fff;border-color:#333;box-shadow:8px 8px 0 #333}
+.tier.mid{transform:scale(1.04);box-shadow:10px 10px 0 var(--r)}
+.tier h3{font-size:22px;font-weight:900;text-transform:uppercase}.tier .p{font-size:70px;font-weight:900;line-height:1;letter-spacing:-.04em;margin:8px 0}.tier .p small{font-size:18px;letter-spacing:0}
+.tier ul{list-style:none;margin:14px 0 22px;font-weight:700;font-size:16px;flex:1}.tier li{padding:5px 0}.tier li:before{content:"✔  ";font-weight:900}
+.tier .btn{background:#000;color:var(--y);border-color:#000;box-shadow:4px 4px 0 var(--r);text-align:center;padding:14px}
+.tier.dark .btn{background:var(--y);color:#000;border-color:var(--y);box-shadow:4px 4px 0 var(--r)}
+.tag{display:inline-block;background:var(--r);color:#fff;font-weight:900;padding:4px 10px;font-size:12px;text-transform:uppercase;margin-bottom:8px;align-self:flex-start}
+@media(max-width:900px){.tiers{grid-template-columns:1fr}.tier.mid{transform:none}}
+</style></head><body>
+<div style="background:#ff2d2d;color:#fff;text-align:center;font-weight:900;padding:8px;font-size:13px;letter-spacing:.06em;text-transform:uppercase">Entwurf zur internen Ansicht · nicht öffentlich · Texte, Preise und Referenzlogo noch nicht freigegeben</div><div class="top"><span>KI-Logo erstellt? ★ Wir machen daraus einen echten Vektor ★ 24 Stunden ★ ab CHF 29.– ★ keine versteckten Kosten ★ Schweizer Preis ★ SVG · PDF · EPS · PNG ★ KI-Logo erstellt? ★ Wir machen daraus einen echten Vektor ★ 24 Stunden ★ ab CHF 29.– ★</span></div>
+<header class="wrap"><nav><div class="logo">VEKTOR<b>FIX</b>.ch</div><a class="btn s" href="#bestellen">Jetzt bestellen</a></nav></header>
+
+<div class="wrap hero">
+<h1>Dein KI-Logo.<br>Als <em>echter Vektor.</em><br><u>In 24 Stunden.</u></h1>
+<p><b>Vom KI-Logo zur eintragbaren Marke. Sauber. In 24 Stunden.</b> Dein Logo aus Midjourney, ChatGPT oder sonst einer KI ist ein Pixelbild. Für Druck, Gründung und Markenanmeldung brauchst du eine saubere Vektordatei, dokumentierte Gestaltung und den richtigen Weg. Ab <b>CHF 29.–</b>, Festpreis, keine versteckten Kosten.</p>
+<a class="btn" href="#bestellen">Preise ansehen</a> <a class="btn s" href="#zoom" style="margin-left:10px">Zoom-Beweis ansehen</a>
+<div class="badges"><span>Lieferung in 24 Stunden</span><span>Festpreis ab CHF 29.–</span><span>Keine versteckten Kosten</span><span>SVG, PDF, EPS, PNG</span><span>Eine Korrektur inklusive</span></div>
+<div class="vs"><div class="a"><img class="pix" src="assets/viri_lowres.png" alt="" style="image-rendering:auto;filter:blur(1px);border-radius:0;background:#000"><h3>KI-Bild</h3><p>Unscharf beim Vergrössern · keine Druckdatei · Kanten zerfransen</p></div>
+<div class="c"><img class="vec" src="assets/viri_logo.svg" alt="" style="border-radius:0;border:0;background:#000"><h3>VEKTORFIX</h3><p>Gestochen scharf in jeder Grösse · Druck, Stempel, Fassade · saubere Pfade</p></div></div>
+</div>
+
+<section id="zoom"><div class="wrap"><h2>Zoome rein. <em>Sieh die Qualität.</em></h2>
+<p class="zl">Echte Referenz: das Logo <b>VIRI</b>. Links das KI-Bild (Pixel), rechts unser Vektor. Zieh den Regler oder fahre mit der Maus über die Bilder.</p>
+<div class="zoomwrap"><div class="sticker">ZOOME<br>INS LOGO!</div>
+<div class="zp"><div class="zt">KI-BILD · PIXEL</div><div class="zv" id="za"><img src="assets/viri_lowres.png" alt="KI-Logo als kleines Pixelbild" style="image-rendering:pixelated"></div></div>
+<div class="zp good"><div class="zt">VEKTORFIX · VEKTOR</div><div class="zv" id="zb"><img src="assets/viri_logo.svg" alt="VIRI Logo als Vektor"></div></div></div>
+<div class="zc"><label>Zoom <b id="zval">1×</b></label><input type="range" id="zr" min="1" max="24" step="0.5" value="1"></div>
+<p class="fine2">Referenz-Logo im Entwurf zu Demo-Zwecken. Veröffentlichung nur mit Freigabe des Logo-Inhabers.</p></div></section>
+<section><div class="wrap"><h2>In drei Schritten <em>zum Vektor</em></h2>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Logo hochladen</h3><p>Erstelle dein Logo mit einer beliebigen KI. Lade das Bild bei uns hoch. PNG oder JPG reicht.</p></div>
+<div class="step"><div class="n">2</div><h3>Wir zeichnen nach</h3><p>Ein Grafiker zeichnet dein Logo als saubere Vektorgrafik nach. Von Hand geprüft, nicht blind per Knopfdruck.</p></div>
+<div class="step"><div class="n">3</div><h3>In 24 Stunden bei dir</h3><p>Du erhältst SVG, PDF, EPS und PNG per E-Mail. Bezahlt wird per Twint oder Karte.</p></div></div></div></section>
+
+<section><div class="wrap"><h2>In jedem Paket: <em>alle Formate</em></h2>
+<div class="get"><div>SVG<small>für Web und Apps</small></div><div>PDF<small>für Druckerei</small></div><div>EPS<small>für Profis</small></div><div>PNG<small>transparent, hochauflösend</small></div></div></div></section>
+
+<section id="bestellen"><div class="wrap"><h2>Drei Preise. <em>Keine Tricks.</em></h2>
+<div class="tiers">
+<div class="tier dark"><h3>Einfach</h3><div class="p">29<small> CHF</small></div><ul><li>Schlichtes Logo oder Schriftzug, bis 3 Farben</li><li>SVG, PDF, EPS, PNG (transparent)</li><li>Lieferung in 24 Stunden</li><li>eine Korrektur gratis</li></ul><a class="btn" href="mailto:BESTELLUNG@PLATZHALTER.ch?subject=Einfach">Bestellen</a></div>
+<div class="tier mid"><span class="tag">Meistgewählt</span><h3>Standard</h3><div class="p">50<small> CHF</small></div><ul><li>Logo mit Symbol, mehrere Farben, Verläufe</li><li>SVG, PDF, EPS, PNG (transparent)</li><li>Einfarbige und negative Version</li><li>Lieferung in 24 Stunden</li><li>eine Korrektur gratis</li></ul><a class="btn" href="mailto:BESTELLUNG@PLATZHALTER.ch?subject=Standard">Bestellen</a></div>
+<div class="tier dark"><span class="tag">Für Gründer</span><h3>Marken-Ready</h3><div class="p">149<small> CHF</small></div><ul><li>Alles aus Standard</li><li>Dokumentierte menschliche Gestaltung</li><li>Ähnlichkeitsrecherche-Bericht (swissreg)</li><li>Checkliste für die Markenanmeldung (IGE)</li><li>Schriftliche Rechteübertragung</li><li>Lieferung in 24 Stunden</li></ul><a class="btn" href="mailto:BESTELLUNG@PLATZHALTER.ch?subject=Marken-Ready">Bestellen</a></div></div>
+<p class="fine" style="text-align:center">Festpreise in CHF. Mehrwertsteuer: [ZU KLÄREN, siehe Impressum]. Kein Rechtsrat. Die Eintragung als Marke entscheidet das IGE; es prüft nicht auf Verwechslung.</p>
+<div class="nohid"><div><b>0.–</b>Setup-Gebühr</div><div><b>0.–</b>Abo</div><div><b>0.–</b>Versand</div><div><b>0.–</b>Überraschungen</div></div></div></section>
+
+<section><div class="wrap"><h2>Für Gründer, Marken <em>und Macher</em></h2>
+<div class="steps">
+<div class="step"><h3>Firma gründen</h3><p>Logo, Briefpapier, Website: alles braucht eine saubere Vektordatei.</p></div>
+<div class="step"><h3>Marke anmelden</h3><p>Für die Markenanmeldung brauchst du eine klare, saubere Abbildung des Zeichens. Wir liefern die Datei. Die Markenprüfung bleibt bei dir und beim IGE.</p></div>
+<div class="step"><h3>Produkte und Merch</h3><p>Stempel, Schilder, Kleider, Verpackung: Vektor druckt in jeder Grösse scharf.</p></div></div></div></section>
+
+<section><div class="wrap"><h2>Die ehrlichen <em>Antworten</em></h2>
+<details><summary>Ist mein Logo danach «rechtlich sicher»?</summary><p>Wir liefern dir eine saubere, von Hand nachgezeichnete Vektordatei und übertragen dir die Nutzungsrechte an dieser Zeichnung (schriftlich in den AGB). Wir prüfen aber nicht, ob dein Logo Rechte Dritter verletzt oder als Marke eintragbar ist. Das entscheidet das Institut für Geistiges Eigentum (IGE). Eine Ähnlichkeitsrecherche auf swissreg.ch kannst du kostenlos selbst machen.</p></details>
+<details><summary>Welche Logos nehmen wir?</summary><p>Eigene Logos, die du selbst mit einer KI erstellt hast oder eigene Skizzen. Keine fremden Marken, keine Logos bekannter Firmen, keine Kopien.</p></details>
+<details><summary>Warum nicht einfach automatisch vektorisieren?</summary><p>Automatische Tools liefern oft unsaubere Pfade, zu viele Punkte und krumme Kanten. Ein Grafiker räumt auf. Darum sieht dein Logo im Druck und im Stempel sauber aus.</p></details>
+<details><summary>Kostet es wirklich nur CHF 50.–?</summary><p>Ja. Der Preis steht oben: CHF 29.– (Einfach), CHF 50.– (Standard), CHF 149.– (Marken-Ready). Keine Setup-Gebühr, kein Abo, keine Zusatzkosten für Dateiformate.</p></details>
+<details><summary>Wie schnell geht es?</summary><p>Wir liefern in 24 Stunden nach Eingang von Zahlung und Logo-Datei. Bei komplexen Logos melden wir uns vorher.</p></details></div></section>
+
+<section class="cta"><div class="wrap"><h2>Pixel raus.<br>Vektor rein.</h2><a class="btn" href="#bestellen">Jetzt Logo einsenden</a></div></section>
+<footer><div class="wrap"><div>© VEKTORFIX · Entwurf</div><div>Impressum · AGB · Datenschutz (Platzhalter, vor Veröffentlichung auszufüllen)</div></div></footer>
+<script>
+(function(){var r=document.getElementById('zr'),v=document.getElementById('zval'),A=document.querySelector('#za img'),B=document.querySelector('#zb img');
+var ox=50,oy=50;function ap(){var z=+r.value;v.textContent=z+'×';[A,B].forEach(function(i){i.style.transformOrigin=ox+'% '+oy+'%';i.style.transform='scale('+z+')'})}
+['za','zb'].forEach(function(id){var e=document.getElementById(id);e.addEventListener('mousemove',function(ev){var b=e.getBoundingClientRect();ox=(ev.clientX-b.left)/b.width*100;oy=(ev.clientY-b.top)/b.height*100;ap()});
+e.addEventListener('wheel',function(ev){ev.preventDefault();r.value=Math.max(1,Math.min(24,+r.value+(ev.deltaY<0?1:-1)));ap()},{passive:false});
+e.addEventListener('touchmove',function(ev){var t=ev.touches[0],b=e.getBoundingClientRect();ox=(t.clientX-b.left)/b.width*100;oy=(t.clientY-b.top)/b.height*100;ap()},{passive:true})});
+r.addEventListener('input',ap);ox=63;oy=73;var m=location.hash.match(/z=([0-9.]+)/);r.value=m?m[1]:1;ap();})();
+</script></body></html>
